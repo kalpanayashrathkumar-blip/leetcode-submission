@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/kalpanayashrathkumar-blip/leetcode-submission/tree/master/0015-3sum) |
+| [0303-range-sum-query-immutable](https://github.com/kalpanayashrathkumar-blip/leetcode-submission/tree/master/0303-range-sum-query-immutable) |
 ## Two Pointers
 |  |
 | ------- |
@@ -13,4 +14,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/kalpanayashrathkumar-blip/leetcode-submission/tree/master/0015-3sum) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/kalpanayashrathkumar-blip/leetcode-submission/tree/master/0303-range-sum-query-immutable) |
+## Prefix Sum
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/kalpanayashrathkumar-blip/leetcode-submission/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
